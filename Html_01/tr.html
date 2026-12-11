@@ -4,6 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>tr</title>
+    <style>
+        thead {
+            background-color: lightgreen;
+            font-size: 15pt;
+        }
+        tbody {
+            font-size: italic;
+        }
+        tfoot {
+            background-color: yellow; font-weight: bold;
+        }
+    </style>
 </head>
 <body>
     <table border="1">
@@ -23,6 +35,50 @@
             <td>2행 2열</td>
             <td>2행 3열</td>
         </tr>
+    </table>
+    <br><br><br>
+    <table border="1">
+        <tr>
+            <td colspan="4">1-1 ~ 1-4</td>
+        </tr>
+        <tr>
+            <td rowspan="2">2-1 <br> 3-1</td>
+            <td rowspan="2">2-2 <br> 3-2</td>
+            <td>2-3</td>
+            <td>2-4</td>
+        </tr>
+        <tr>
+            <td colspan="2">3-3, 3-4</td>
+        </tr>
+    </table>
+    <br><br><br>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>과목</th>
+                <th>점수</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>국어</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>영어</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>수학</td>
+                <td>85</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>평균</td>
+                <td>90</td>
+            </tr>
+        </tfoot>
     </table>
 </body>
 </html>
